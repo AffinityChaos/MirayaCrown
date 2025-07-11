@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Miraya Crown | Contact Us</title>
+    <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+  <!-- cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/preloader.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <header class=" w-full" id="header">
+    <div class="flex  lg:mx-25 justify-between lg:justify-around gap-x-6 items-center py-3">
+      <div class="mx-2">
+        <a href="index.html"><img src="assets/logo1.png" alt="" class="w-32 lg:w-24"></a>
+      </div>
+      <div class="block lg:hidden mx-2">
+        <button onclick="mobileNav()" class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2"
+          id="hamburger-btn">
+          <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
+          <i class="fa-solid fa-bars text-3xl active"></i>
+        </button>
+
+      </div>
+      <nav class="absolute lg:static top-20 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
+        <ul class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 nav-list mt-3 lg:mt-0">
+          <li class="nav-item border-b lg:border-0"><a href="index.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Home</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="about.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">About
+              Us</a></li>
+          <li class="nav-item border-b lg:border-0"><a href="service.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block ">Services</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="gallery.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
+          </li>
+          <li class="nav-item border-b lg:border-0 "><a href="contact.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block round active">Contact
+              Us</a></li>
+        </ul>
+
+
+        <ul class="flex lg:hidden p-2 primary-bg-color my-2">
+
+          <li class="w-8 h-8  shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-facebook text-xl "></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-instagram text-xl"></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-youtube text-xl"></i>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="px-4 text-white lg:hidden py-2 mb-3 lg:mb-0">
+          <li>
+            PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </li>
+          <li>
+            <a href="tel:9990593636"
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-solid fa-phone text-lg"> :</i> +91-9990-593-636
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@mirayacrown.com "
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-regular fa-envelope text-lg"> <strong>:</strong></i>
+              info@mirayacrown.com,
+            </a>
+          </li>
+          <li>
+            <a href="mailto:mirayacrown.tcgn@gmail.com
+" class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+
+              mirayacrown.tcgn@gmail.com
+
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <a href="Contact.html"
+        class="hidden lg:block px-5 py-2 border border-gray-300 text-white font-semibold hover:bg-white transition-all duration-1200 hover:text-yellow-600"
+        data-text="Reservation">
+        Reservation
+      </a>
+    </div>
+  </header>
+    <!-- page title -->
+    <div
+        class="w-full h-[100vh] parallax flex items-center justify-center flex-col text-center border border-red-800 primary-bg-color"  style="background-image: url(assets/images/7.jpg);">
+        <div class="content">
+            <h1 class="text-5xl font-semibold tracking-wider mb-6 text-white">Contact Us</h1>
+            <P class="tracking-wide text-white text-sm">Home <span class="text-red-400 mx-2">|</span> Contact Us</P>
+        </div>
+    </div>
+
+    <!-- contact -->
+  <div class="w-full h-fit p-2 py-8 lg:p-20 contact flex flex-wrap">
+    <div class="w-full lg:w-[36%] flex flex-col justify-center px-4">
+      <div class="pb-4 mb-3 border-b border-gray-300 flex items-center">
+        <div class="w-[90px] h-[90px] rounded-full overflow-hidden border border-gray-300 mr-4">
+          <img src="assets/location.png" alt="" class="w-full h-full object-cover" />
+        </div>
+        <div class="w-[70%]">
+          <h3 class="font-semibold text-md text-primary mb-2">Address</h3>
+          <address class="text-sm text-secondary">
+            PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </address>
+        </div>
+      </div>
+      <div class="flex pb-4 mb-3 border-b border-gray-300">
+        <div class="w-[90px] h-[90px] rounded-full overflow-hidden border border-gray-300 mr-4">
+          <img src="assets/mail.png" alt="" class="w-full h-full object-cover" />
+        </div>
+        <div class="w-[70%]">
+          <h3 class="font-semibold text-md text-primary mb-2">Message Us</h3>
+          <a href="mailto:info@mirayacrown.com" class="text-sm block text-secondary">info@mirayacrown.com</a>
+          <a href="mailto:mirayacrown.tcgn@gmail.com" class="text-sm text-secondary">mirayacrown.tcgn@gmail.com</a>
+        </div>
+      </div>
+      <div class="pb-4 mb-3 border-b border-gray-300 flex">
+        <div class="w-[90px] h-[90px] rounded-full overflow-hidden border border-gray-300 mr-4">
+          <img src="assets/phone.png" alt="" class="w-full h-full object-cover" />
+        </div>
+        <div class="w-[70%] flex flex-col justify-start">
+          <h3 class="font-semibold text-md text-primary mb-2">Mobile</h3>
+          <a href="tel:9990593636" class="text-xs text-secondary">+91-9990-593-636</a>
+        </div>
+      </div>
+    </div>
+    <div class="w-full lg:w-[64%] bg-gray-100 px-4 py-8 lg:p-[100px]">
+      <h2 class="word-spacing-wide text-4xl font-semibold text-center text-primary">
+        Get In Touch
+      </h2>
+      <form action="mail.php" method="post" class="w-full mt-8">
+        <div class="w-full flex justify-between mb-4">
+          <input type="text" name="Name" id="" placeholder="Name"
+            class="px-3 py-2.5.5 text-sm border border-gray-300 w-[48%] outline-none text-secondary" />
+          <input type="email" name="Email" id="" placeholder="Email"
+            class="px-3 py-2.5 text-sm border border-gray-300 w-[48%] outline-none text-secondary" />
+        </div>
+        <div class="w-full flex justify-between mb-4">
+          <input type="tel" name="Mobile" id="" placeholder="Phone Number"
+            class="px-3 py-2.5 text-sm border border-gray-300 w-[48%] outline-none text-secondary" />
+          <input type="number" name="Guests" id="" placeholder="Number Of Guests"
+            class="px-3 py-2.5 text-sm border border-gray-300 w-[48%] outline-none text-secondary" />
+        </div>
+        <div class="w-full mb-4">
+          <textarea name="Message" id="" placeholder="Subject"
+            class="w-full outline-none text-secondary text-sm px-3 pt-2.5 border border-gray-300" rows="4"></textarea>
+        </div>
+        <button type="submit" class="tracking-wide button-primary w-full">
+          SUBMIT NOW
+        </button>
+      </form>
+    </div>
+  </div>
+   <!-- footer -->
+  <footer class="w-full primary-bg-color pt-10 lg:pt-0">
+    <div class="grid sm:grid-cols-1 lg:grid-cols-4 sm:p-2 lg:p-20 lg:pb-10">
+      <div class="mx-2 my-2 lg:m-0">
+        <div class="h-[80px] lg:h-[80px]">
+          <img src="assets/logo1.png" alt="" class="h-full object-fit">
+        </div>
+        <ul class="social flex gap-x-3  mt-4">
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-facebook text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-instagram text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-twitter text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-youtube text-xl"></i></a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Quick Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="index.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Home</a></li>
+          <li class="pb-1"><a href="gallery.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Our Gallery</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Services</a></li>
+          <li class="pb-1"><a href="about.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">About Us</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Useful Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Privacy Policy</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Terms & Conditions</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Book an Appointment</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Connect With US</h5>
+        <div class="px-2">
+          <address class="text-sm text-white pb-1 text-sm"> PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </address>
+          <a href="tel:9990593636"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">+91-9990-593-636</a>
+          <a href="mailto:info@mirayacrown.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">info@mirayacrown.com</a>
+          <a href="mailto:mirayacrown.tcgn@gmail.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">mirayacrown.tcgn@gmail.com</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="border-t border-yellow-800 sm:mx-4 lg:mx-20">
+      <p class="text-center text-xs text-white py-3">Copyright © 2025. All rights reserved. <a href="rantechnology.in"
+          class="pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800">Powered by Rantechnology</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/Swiper.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

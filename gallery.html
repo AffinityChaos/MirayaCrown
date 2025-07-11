@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miraya Crown | Our Gallery</title>
+  <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+  <!-- cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/preloader.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body>
+  <header class=" w-full" id="header">
+    <div class="flex  lg:mx-25 justify-between lg:justify-around gap-x-6 items-center py-3">
+      <div class="mx-2">
+        <a href="index.html"><img src="assets/logo1.png" alt="" class="w-32 lg:w-24"></a>
+      </div>
+      <div class="block lg:hidden mx-2">
+        <button onclick="mobileNav()" class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2"
+          id="hamburger-btn">
+          <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
+          <i class="fa-solid fa-bars text-3xl active"></i>
+        </button>
+
+      </div>
+      <nav class="absolute lg:static top-20 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
+        <ul class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 nav-list mt-3 lg:mt-0">
+          <li class="nav-item border-b lg:border-0"><a href="index.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Home</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="about.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">About
+              Us</a></li>
+          <li class="nav-item border-b lg:border-0"><a href="service.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block ">Services</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="gallery.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block round active">Gallery</a>
+          </li>
+          <li class="nav-item border-b lg:border-0 "><a href="contact.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Contact
+              Us</a></li>
+        </ul>
+
+
+        <ul class="flex lg:hidden p-2 primary-bg-color my-2">
+
+          <li class="w-8 h-8  shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-facebook text-xl "></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-instagram text-xl"></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-youtube text-xl"></i>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="px-4 text-white lg:hidden py-2 mb-3 lg:mb-0">
+          <li>
+            PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </li>
+          <li>
+            <a href="tel:9990593636"
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-solid fa-phone text-lg"> :</i> +91-9990-593-636
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@mirayacrown.com "
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-regular fa-envelope text-lg"> <strong>:</strong></i>
+              info@mirayacrown.com,
+            </a>
+          </li>
+          <li>
+            <a href="mailto:mirayacrown.tcgn@gmail.com
+" class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+
+              mirayacrown.tcgn@gmail.com
+
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <a href="Contact.html"
+        class="hidden lg:block px-5 py-2 border border-gray-300 text-white font-semibold hover:bg-white transition-all duration-1200 hover:text-yellow-600"
+        data-text="Reservation">
+        Reservation
+      </a>
+    </div>
+  </header>
+  <!-- page title -->
+  <div
+    class="w-full h-[70vh] lg:h-[100vh] parallax flex items-center justify-center flex-col text-center border border-red-800 primary-bg-color"
+    style="background-image: url(assets/images/4.jpg);">
+    <div class="content">
+      <h1 class="text-5xl font-semibold tracking-wider mb-6 text-white">Our Gallery</h1>
+      <P class="tracking-wide text-white text-sm">Home <span class="text-red-400 mx-2">|</span> Our Gallery</P>
+    </div>
+  </div>
+  <!-- Gallery -->
+  <div class="w-full h-fit p-4 lg:px-20 lg:py-10 gallery">
+    <div class="w-full text-center">
+      <!-- <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">Our Gallery</small> -->
+      <h2 class="text-xl lg:text-3xl font-bold italic tracking-wide mt-2 text-primary drop-shadow-lg">Moments Captured, Memories Created.</h2>
+      <p class="text-secondary text-sm mt-3 lg:px-40">Our gallery captures the essence of every celebration — from intimate gatherings to grand events. Explore the vibrant energy, elegant décor, and joyful memories that define our space.</p>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-1 mt-10">
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p1.jpg" data-lightbox="miraya">
+          <img src="assets/images/p1.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p2.jpg" data-lightbox="miraya">
+          <img src="assets/images/p2.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p3.jpg" data-lightbox="miraya">
+          <img src="assets/images/p3.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p4.jpg" data-lightbox="miraya">
+          <img src="assets/images/p4.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p5.jpg" data-lightbox="miraya">
+          <img src="assets/images/p5.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p6.jpg" data-lightbox="miraya">
+          <img src="assets/images/p6.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div> 
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/p7.jpg" data-lightbox="miraya">
+          <img src="assets/images/p7.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/8.jpg" data-lightbox="miraya">
+          <img src="assets/images/8.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <!-- New Images -->
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G1.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G1.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G2.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G2.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G3.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G3.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G4.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G4.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div><div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G4.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G4.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G5.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G5.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G6.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G6.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G7.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G7.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G8.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G8.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G10.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G10.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G11.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G11.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G12.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G12.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G13.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G13.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G14.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G14.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G15.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G15.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G16.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G16.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G17.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G17.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G18.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G18.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G19.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G19.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G20.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G20.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G21.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G21.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G22.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G22.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G23.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G23.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G24.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G24.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G25.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G25.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/images/NewImages/G26.jpg" data-lightbox="miraya">
+          <img src="assets/images/NewImages/G26.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/out1.jpg" data-lightbox="miraya">
+          <img src="assets/out1.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      <div class="border border-gray-300 overflow-hidden gallery-img">
+        <a href="assets/out3.jpg" data-lightbox="miraya">
+          <img src="assets/out3.jpg" alt="" class="w-full h-full object-cover">
+        </a>
+      </div>
+      
+    </div>
+  </div>
+  <div class="w-full h-fit  p-2 lg:px-20 lg:py-10 gallery">
+    <div class="px-2">
+      <!-- <h2 class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">Our Gallery</h2> -->
+      <h3 class="text-xl lg:text-3xl font-bold italic tracking-wide my-2 text-primary">
+        A glimpse into our unforgettable moments
+      </h3>
+    </div>
+    <div class="grid grid-cols-2 lg:grid-cols-2 mt-8">
+      <div class="m-1">
+        <div class="relative overflow-hidden h-[30vh] lg:h-[70vh] primary-bg-color rounded-lg gallery-img">
+          <img src="assets/images/p11.jpg" alt="" class="w-full h-full object-cover" />
+          <h3
+            class="w-full absolute bottom-0 left-0 p-3 text-sm lg:text-2xl font-semibold transparent-layer tracking-wider word-spacing-wide text-white">
+            Indoor Images
+          </h3>
+        </div>
+      </div>
+      <div class="m-1">
+        <div class="relative overflow-hidden h-[30vh] lg:h-[70vh] primary-bg-color sm:mt-4 md:mt-0 rounded-lg gallery-img">
+          <img src="assets/out2.jpg" alt="" class="w-full h-full object-cover" />
+          <h3
+            class="w-full absolute bottom-0 left-0 p-3 text-sm lg:text-2xl font-semibold transparent-layer tracking-wider word-spacing-wide text-white">
+            Outdoor Images
+          </h3>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- footer -->
+  <footer class="w-full primary-bg-color pt-10 lg:pt-0">
+    <div class="grid sm:grid-cols-1 lg:grid-cols-4 sm:p-2 lg:p-20 lg:pb-10">
+      <div class="mx-2 my-2 lg:m-0">
+        <div class="h-[80px] lg:h-[80px]">
+          <img src="assets/logo1.png" alt="" class="h-full object-fit">
+        </div>
+        <ul class="social flex gap-x-3  mt-4">
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-facebook text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-instagram text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-twitter text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-youtube text-xl"></i></a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Quick Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="index.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Home</a></li>
+          <li class="pb-1"><a href="gallery.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Our Gallery</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Services</a></li>
+          <li class="pb-1"><a href="about.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">About Us</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Useful Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Privacy Policy</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Terms & Conditions</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Book an Appointment</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Connect With US</h5>
+        <div class="px-2">
+          <address class="text-sm text-white pb-1 text-sm"> PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </address>
+          <a href="tel:9990593636"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">+91-9990-593-636</a>
+          <a href="mailto:info@mirayacrown.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">info@mirayacrown.com</a>
+          <a href="mailto:mirayacrown.tcgn@gmail.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">mirayacrown.tcgn@gmail.com</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="border-t border-yellow-800 sm:mx-4 lg:mx-20">
+      <p class="text-center text-xs text-white py-3">Copyright © 2025. All rights reserved. <a href="rantechnology.in"
+          class="pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800">Powered by Rantechnology</a>
+      </p>
+    </div>
+  </footer>
+  <!-- scripts -->
+  
+  <!-- scripts -->
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/Swiper.js"></script>
+<script src="js/script.js"></script>
+
+<!-- Lightbox2 (Only Once!) -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (window.lightbox && typeof lightbox.option === "function") {
+      lightbox.option({
+        'resizeDuration': 200,
+        'wrapAround': true,
+        'fadeDuration': 200,
+        'imageFadeDuration': 200
+      });
+    }
+  });
+</script>
+
+
+
+</body>
+
+</html>

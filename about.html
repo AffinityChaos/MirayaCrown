@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miraya Crown | About Us</title>
+    
+  <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
+  <!-- cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="css/preloader.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+    <header class=" w-full" id="header">
+    <div class="flex  lg:mx-25 justify-between lg:justify-around gap-x-6 items-center py-3">
+      <div class="mx-2">
+        <a href="index.html"><img src="assets/logo1.png" alt="" class="w-32 lg:w-24"></a>
+      </div>
+      <div class="block lg:hidden mx-2">
+        <button onclick="mobileNav()" class="hamburger-menu flex flex-col justify-center items-center gap-y-1 p-2"
+          id="hamburger-btn">
+          <!-- <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span>
+                    <span class="line w-8 h-1 burger rounded transition-transform duration-300"></span> -->
+          <i class="fa-solid fa-bars text-3xl active"></i>
+        </button>
+
+      </div>
+      <nav class="absolute lg:static top-20 w-full lg:w-fit lg:rounded-full navbar-show z-40" id="navbar">
+        <ul class="w-full lg:py-0 px-0 mx-2 lg:mx-0 lg:flex gap-x-6 lg:gap-x-0 nav-list mt-3 lg:mt-0">
+          <li class="nav-item border-b lg:border-0"><a href="index.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Home</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="about.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block round active">About
+              Us</a></li>
+          <li class="nav-item border-b lg:border-0"><a href="service.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block ">Services</a>
+          </li>
+          <li class="nav-item border-b lg:border-0"><a href="gallery.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Gallery</a>
+          </li>
+          <li class="nav-item border-b lg:border-0 "><a href="contact.html"
+              class="w-full lg:w-28 text-xl lg:text-sm xl:text-sm tracking-wide text-white font-semibold  px-1 lg:px-4 lg:text-center py-2 inline-block">Contact
+              Us</a></li>
+        </ul>
+
+
+        <ul class="flex lg:hidden p-2 primary-bg-color my-2">
+
+          <li class="w-8 h-8  shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-facebook text-xl "></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-instagram text-xl"></i>
+            </a>
+          </li>
+          <li class="w-8 h-8 shadow rounded-full  mx-1.2">
+            <a href="" class="w-full h-full flex items-center justify-center text-white">
+              <i class="fa-brands fa-youtube text-xl"></i>
+            </a>
+          </li>
+        </ul>
+
+        <ul class="px-4 text-white lg:hidden py-2 mb-3 lg:mb-0">
+          <li>
+            PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </li>
+          <li>
+            <a href="tel:9990593636"
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-solid fa-phone text-lg"> :</i> +91-9990-593-636
+            </a>
+          </li>
+          <li>
+            <a href="mailto:info@mirayacrown.com "
+              class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+              <i class="fa-regular fa-envelope text-lg"> <strong>:</strong></i>
+              info@mirayacrown.com,
+            </a>
+          </li>
+          <li>
+            <a href="mailto:mirayacrown.tcgn@gmail.com
+" class="flex items-center gap-1 font-semibold text-white hover:text-yellow-700 transition-all duration-800">
+
+              mirayacrown.tcgn@gmail.com
+
+            </a>
+          </li>
+
+        </ul>
+      </nav>
+
+      <a href="Contact.html"
+        class="hidden lg:block px-5 py-2 border border-gray-300 text-white font-semibold hover:bg-white transition-all duration-1200 hover:text-yellow-600"
+        data-text="Reservation">
+        Reservation
+      </a>
+    </div>
+  </header>
+    <!-- page title -->
+    <div class="w-full h-[70vh] lg:h-[100vh] parallax flex items-center justify-center flex-col text-center border border-red-800 primary-bg-color" style="background-image: url(assets/images/8.jpg);">
+        <div class="content">
+            <h1 class="text-5xl font-semibold tracking-wider mb-6 text-white">About Us</h1>
+            <P class="tracking-wide text-white text-sm">Home <span class="text-red-400 mx-2">|</span> About Us</P>
+        </div>
+    </div>
+  <!-- About Us -->
+  <div class="about pt-10 lg:pt-20">
+    <div class="grid grid-cols-1 lg:grid-cols-2  lg:px-20 lg:pb-10">
+      <div class="p-4 lg:pr-8">
+        <div class="w-full">
+          <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">About Us</small>
+          <h3 class="text-3xl font-bold italic tracking-wide my-2 text-primary">
+            Where
+            <span class="drop-shadow-lg">Celebrations Come to Life!</span>
+          </h3>
+        </div>
+        <div class="w-full">
+          <p class="text-sm text-secondary mb-2">
+            Welcome to Miraya Crown Banquet, the most sought-after event
+            destination in Greater Noida West! Ideally located at PKS Town
+            Central near Ek Murti Chowk, we offer the perfect blend of luxury,
+            convenience, and unforgettable experiences.
+          </p>
+          <p class="text-sm text-secondary mb-2">
+            Whether you're planning a wedding, reception, engagement, birthday
+            bash, or corporate event, we’ve got you covered with two stunning
+            venues — the grand Celeste Hall (up to 1200 guests) and the
+            elegant Rossette Hall (up to 350 guests).
+          </p>
+          <p class="text-sm text-secondary mb-2">
+            From dazzling décor and gourmet catering to DJs, dancers, live
+            music, and themed setups — we turn your dreams into spectacular
+            reality.
+          </p>
+        </div>
+        <a class="text-sm text-white primary-bg-color px-4 py-2 border border-gray-300 hover:bg-white hover:text-yellow-700 transition-all duration-400 inline-block mt-4"
+          href="about.html">
+          Read More
+        </a>
+      </div>
+      <div class="h-[40vh] lg:h-[80vh] p-1">
+        <div class="swiper mySwiper3 w-full h-full">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide bg-green-200">
+              <img src="assets/images/p2.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p3.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p4.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p5.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p6.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p7.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/p8.jpg" alt="" class="w-full h-full object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+    <div class="grid grid-cols-2  lg:grid-cols-4 gap-x-4 primary-bg-color lg:px-20 py-10 ">
+      <div class="flex flex-row my-2 gap-x-3 lg:gap-x-6 lg:gap-x-6 justify-center items-center">
+        <img src="assets/area.png" alt="" class="w-12 lg:w-16" />
+        <div>
+          <h3 class="text-lg lg:text-xl font-semibold text-white my-1">22000 sq. ft.</h3>
+          <p class="text-xs font-bold text-secondary">Square Feet Area</p>
+        </div>
+      </div>
+      <div class="flex flex-row my-2 gap-x-3 lg:gap-x-6 justify-center items-center">
+        <img src="assets/time.png" alt="" class="w-12 lg:w-16" />
+        <div>
+          <h3 class="text-lg lg:text-xl font-semibold text-white my-1">20+</h3>
+          <p class="text-xs font-bold text-secondary">Years of Experience</p>
+        </div>
+      </div>
+      <div class="flex flex-row gap-x-3 lg:gap-x-6 justify-center items-center">
+        <img src="assets/hosted.png" alt="" class="w-12 lg:w-16" />
+        <div>
+          <h3 class="text-lg lg:text-xl font-semibold text-white my-1">800+</h3>
+          <p class="text-xs font-bold text-secondary">Ceremonies Hosted</p>
+        </div>
+      </div>
+      <div class="flex flex-row gap-x-3 lg:gap-x-6 justify-center items-center">
+        <img src="assets/capacity.png" alt="" class="w-12 lg:w-16" />
+        <div>
+          <h3 class="text-lg lg:text-xl font-semibold text-white my-1">Up to 1,200</h3>
+          <p class="text-xs font-bold text-secondary">Guest Capacity</p>
+        </div>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-1 lg:grid-cols-2 lg:hidden">
+      <div class="h-[40vh] lg:h-[80vh] overflow-hidden p-1 lg:p-0">
+        <img src="assets/images/p1.jpg" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex justify-centerflex justify-center items-center flex-col p-3 lg:p-12">
+        <div class="w-full">
+          <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">Celeste Hall</small>
+          <h3 class="text-xl lg:text-3xl font-bold italic tracking-wide my-2 text-primary">
+            Grandeur
+            <span class="drop-shadow-lg">Perfected for Unforgettable Celebrations
+            </span>
+          </h3>
+        </div>
+        <div class="w-full">
+          <p class="text-sm text-secondary mb-2">
+            Step into Celeste Hall, where elegance meets scale. With a
+            luxurious setup that comfortably hosts up to 600 guests
+            (expandable to 1,200 when combined with our adjoining hall),
+            Celeste is the ultimate venue for weddings, receptions, corporate
+            events, and large-scale celebrations.
+          </p>
+          <p class="text-sm text-secondary mb-2">
+            Expect grandeur at every step — from bespoke décor and gourmet
+            catering to smooth logistics and impeccable service. Every moment
+            here is crafted for impact and indulgence.
+          </p>
+        </div>
+      </div>
+    </div>
+    <div class="grid sm:grid-cols-1 lg:grid-cols-2 lg:hidden">
+      <div class="lg:hidden h-[40vh] lg:h-[80vh] overflow-hidden p-1">
+        <img src="assets/images/p14.jpg" alt="" class="w-full h-full object-cover" />
+      </div>
+      <div class="flex justify-centerflex justify-center items-center flex-col p-3 lg:p-16">
+        <div class="w-full">
+          <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">
+            Rossette Hall</small>
+          <h3 class="text-xl lg:text-3xl font-bold italic tracking-wide my-2 text-primary">
+            Where <span class="drop-shadow-lg">Intimacy Meets Elegance </span>
+          </h3>
+        </div>
+        <div class="w-full">
+          <p class="text-sm text-secondary mb-2">
+            Rossette Hall is a refined, intimate space for celebrating life’s
+            meaningful moments with style. Designed for up to 350 guests, it’s
+            perfect for engagements, birthday parties, anniversaries, and
+            elegant receptions.
+          </p>
+          <p class="text-sm text-secondary mb-2">
+            With its sophisticated ambiance, custom themes, and attention to
+            detail, Rossette delivers a boutique event experience — warm,
+            personal, and unforgettable.
+          </p>
+        </div>
+      </div>
+      <div class="hidden lg:block h-[40vh] lg:h-[80vh] overflow-hidden">
+        <img src="assets/images/p14.jpg" alt="" class="w-full h-full object-cover" />
+      </div>
+    </div>
+  </div>
+  <!-- Our halls -->
+  <div class="hidden lg:block w-full h-full p-2 py-8 lg:px-12 lg:py-12 lg:pb-20 xl:pt-10">
+    <div class="w-full text-center lg:p-0">
+      <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">Our Halls</small>
+      <h3 class="text-xl lg:text-3xl font-bold italic tracking-wide mt-2 text-primary">
+        Because
+        <span class="drop-shadow-lg">Your Event Deserves the Best!</span>
+      </h3>
+    </div>
+    <div class="grid grid-cols-1 lg:grid-cols-2 py-10">
+      <div class="lg:mx-4 relative">
+        <div class="w-full h-[60vh] overflow-hidden hall">
+          <img src="assets/images/p2.jpg" alt="" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 z-20 p-3 halls">
+            <h2 class="text-sm lg:text-2xl text-white mb-1">Rossette Hall</h2>
+            <p class="text-sm text-white">With its sophisticated ambiance, custom themes, and attention to
+            detail, Rossette delivers a boutique event experience — warm,
+            personal, and unforgettable.</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:mx-4 mt-32 mb-10 lg:my-0 relative">
+        <div class="w-full h-[60vh] overflow-hidden hall">
+          <img src="assets/images/p13.jpg" alt="" class="w-full h-full object-cover">
+          <div class="absolute bottom-0 z-20 p-3 halls">
+            <h2 class="text-sm lg:text-2xl text-white mb-1">Celeste Hall</h2>
+            <p class="text-white text-sm">Expect grandeur at every step — from bespoke décor and gourmet
+            catering to smooth logistics and impeccable service. Every moment
+            here is crafted for impact and indulgence.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- why choose us -->
+
+  <div class="w-full h-full p-2 py-8 lg:px-12 lg:py-12 xl:pt-20 why_choose flex flex-wrap">
+    <div class="w-full lg:w-[36%]">
+      <small class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">WHY CHOOSE US</small>
+      <h3 class="text-3xl font-bold italic tracking-wide mt-2 text-primary">
+        Because
+        <span class="drop-shadow-lg">Your Event Deserves the Best!</span>
+      </h3>
+    </div>
+    <div class="w-full lg:w-[64%] flex flex-wrap">
+      <!-- card 1 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-r border-gray-300">
+        <div class="w-full mb-4">
+          <img src="assets/parking.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Ample Parking
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            Ample parking space ensures convenience and ease for all your
+            guests.
+          </p>
+        </div>
+      </div>
+      <!-- card 2 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 border-b border-gray-300">
+        <div class="w-full mb-4">
+          <img src="assets/services.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Comprehensive Services
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            From catering to decor, we cover every aspect to make your event
+            unforgettable.
+          </p>
+        </div>
+      </div>
+      <!-- card 3 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-r border-gray-300">
+        <div class="w-full mb-4">
+          <img src="assets/rooms.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Luxuary Rooms
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            Relax in our elegantly designed rooms for a perfect getaway.
+          </p>
+        </div>
+      </div>
+      <!-- card 4 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 border-b border-gray-300">
+        <div class="w-full mb-4">
+          <img src="assets/pool.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Swimming Pool
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            Host poolside parties or unwind with a stunning view.
+          </p>
+        </div>
+      </div>
+      <!-- card 5 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-b-0 lg:border-r border-gray-300">
+        <div class="w-full mb-4">
+          <img src="assets/outdoor.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Outdoor Spaces
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            Celebrate under the open sky in our lush, green venues.
+          </p>
+        </div>
+      </div>
+      <!-- card 6 -->
+      <div class="w-full lg:w-[50%] h-fit p-3 ">
+        <div class="w-full mb-4">
+          <img src="assets/indoor.png" alt="" class="w-[70px] h-[70px] " />
+        </div>
+        <div class="w-full pr-4">
+          <h3 class="text-xl font-semibold tracking-wider mb-2 text-primary">
+            Indoor Spaces
+          </h3>
+          <p class="text-sm tracking-wider text-secondary">
+            Elegant halls designed to host unforgettable events.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- footer -->
+  <footer class="w-full primary-bg-color pt-10 lg:pt-0">
+    <div class="grid sm:grid-cols-1 lg:grid-cols-4 sm:p-2 lg:p-20 lg:pb-10">
+      <div class="mx-2 my-2 lg:m-0">
+        <div class="h-[80px] lg:h-[80px]">
+          <img src="assets/logo1.png" alt="" class="h-full object-fit">
+        </div>
+        <ul class="social flex gap-x-3  mt-4">
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-facebook text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-instagram text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-twitter text-xl"></i></a></li>
+          <li><a href=""
+              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
+                class="fa-brands fa-youtube text-xl"></i></a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Quick Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="index.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Home</a></li>
+          <li class="pb-1"><a href="gallery.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Our Gallery</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Services</a></li>
+          <li class="pb-1"><a href="about.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">About Us</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Useful Links</h5>
+        <ul class="px-2">
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Privacy Policy</a></li>
+          <li class="pb-1"><a href="contact.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Terms & Conditions</a></li>
+          <li class="pb-1"><a href="service.html"
+              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Book an Appointment</a></li>
+        </ul>
+      </div>
+      <div class="mx-2 my-2 lg:m-0">
+        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Connect With US</h5>
+        <div class="px-2">
+          <address class="text-sm text-white pb-1 text-sm"> PKST Town Central, Near Ek Murti Chowk, Greater Noida West
+          </address>
+          <a href="tel:9990593636"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">+91-9990-593-636</a>
+          <a href="mailto:info@mirayacrown.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">info@mirayacrown.com</a>
+          <a href="mailto:mirayacrown.tcgn@gmail.com"
+            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">mirayacrown.tcgn@gmail.com</a>
+        </div>
+
+      </div>
+    </div>
+    <div class="border-t border-yellow-800 sm:mx-4 lg:mx-20">
+      <p class="text-center text-xs text-white py-3">Copyright © 2025. All rights reserved. <a href="rantechnology.in"
+          class="pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800">Powered by Rantechnology</a>
+      </p>
+    </div>
+  </footer>
+  <!-- scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/Swiper.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

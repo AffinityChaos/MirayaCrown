@@ -7,14 +7,60 @@
   <title>Miraya Crown | Our Gallery</title>
   <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
   <!-- cdn -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
-    integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="css/preloader.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .lightbox-overlay {
+      position: fixed;
+      display: none;
+      justify-content: center;
+      align-items: center;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.85);
+      z-index: 9999;
+    }
 
+    .lightbox-overlay.active {
+      display: flex;
+    }
+
+    .lightbox-overlay img {
+      max-width: 90%;
+      max-height: 90%;
+      box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    }
+
+    .close-btn, .nav-btn {
+      position: absolute;
+      top: 20px;
+      font-size: 32px;
+      color: white;
+      cursor: pointer;
+      z-index: 10000;
+    }
+
+    .close-btn {
+      right: 30px;
+    }
+
+    .nav-btn.prev {
+      left: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+
+    .nav-btn.next {
+      right: 20px;
+      top: 50%;
+      transform: translateY(-50%);
+    }
+  </style>
 </head>
 
 <body>
@@ -111,12 +157,13 @@
   <!-- page title -->
   <div
     class="w-full h-[70vh] lg:h-[100vh] parallax flex items-center justify-center flex-col text-center border border-red-800 primary-bg-color"
-    style="background-image: url(assets/images/4.jpg);">
+    style="background-image: url(assets/images/NewImages/N2.jpg);">
     <div class="content">
       <h1 class="text-5xl font-semibold tracking-wider mb-6 text-white">Our Gallery</h1>
       <P class="tracking-wide text-white text-sm">Home <span class="text-red-400 mx-2">|</span> Our Gallery</P>
     </div>
   </div>
+
   <!-- Gallery -->
   <div class="w-full h-fit p-4 lg:px-20 lg:py-10 gallery">
     <div class="w-full text-center">
@@ -308,36 +355,13 @@
       
     </div>
   </div>
-  <div class="w-full h-fit  p-2 lg:px-20 lg:py-10 gallery">
-    <div class="px-2">
-      <!-- <h2 class="font-bold text-xs tracking-widest word-spacing-wide text-secondary">Our Gallery</h2> -->
-      <h3 class="text-xl lg:text-3xl font-bold italic tracking-wide my-2 text-primary">
-        A glimpse into our unforgettable moments
-      </h3>
-    </div>
-    <div class="grid grid-cols-2 lg:grid-cols-2 mt-8">
-      <div class="m-1">
-        <div class="relative overflow-hidden h-[30vh] lg:h-[70vh] primary-bg-color rounded-lg gallery-img">
-          <img src="assets/images/p11.jpg" alt="" class="w-full h-full object-cover" />
-          <h3
-            class="w-full absolute bottom-0 left-0 p-3 text-sm lg:text-2xl font-semibold transparent-layer tracking-wider word-spacing-wide text-white">
-            Indoor Images
-          </h3>
-        </div>
-      </div>
-      <div class="m-1">
-        <div class="relative overflow-hidden h-[30vh] lg:h-[70vh] primary-bg-color sm:mt-4 md:mt-0 rounded-lg gallery-img">
-          <img src="assets/out2.jpg" alt="" class="w-full h-full object-cover" />
-          <h3
-            class="w-full absolute bottom-0 left-0 p-3 text-sm lg:text-2xl font-semibold transparent-layer tracking-wider word-spacing-wide text-white">
-            Outdoor Images
-          </h3>
-        </div>
-      </div>
-    </div>
+  <!-- Lightbox HTML -->
+  <div class="lightbox-overlay" id="lightbox">
+    <span class="close-btn" onclick="closeLightbox()">&times;</span>
+    <span class="nav-btn prev" onclick="navigateLightbox(-1)">&#10094;</span>
+    <img id="lightbox-img" src="" alt="Gallery View" />
+    <span class="nav-btn next" onclick="navigateLightbox(1)">&#10095;</span>
   </div>
-
-
   <!-- footer -->
   <footer class="w-full primary-bg-color pt-10 lg:pt-0">
     <div class="grid sm:grid-cols-1 lg:grid-cols-4 sm:p-2 lg:p-20 lg:pb-10">
@@ -407,30 +431,47 @@
       </p>
     </div>
   </footer>
-  <!-- scripts -->
-  
-  <!-- scripts -->
-<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
-<script src="js/Swiper.js"></script>
-<script src="js/script.js"></script>
+  <!-- Scripts -->
+  <script>
+    const lightboxOverlay = document.getElementById("lightbox");
+    const lightboxImg = document.getElementById("lightbox-img");
+    const galleryImages = document.querySelectorAll(".gallery-img a");
+    let currentIndex = 0;
 
-<!-- Lightbox2 (Only Once!) -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js"></script>
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    if (window.lightbox && typeof lightbox.option === "function") {
-      lightbox.option({
-        'resizeDuration': 200,
-        'wrapAround': true,
-        'fadeDuration': 200,
-        'imageFadeDuration': 200
+    galleryImages.forEach((link, index) => {
+      link.addEventListener("click", (e) => {
+        e.preventDefault();
+        currentIndex = index;
+        openLightbox(link.href);
       });
+    });
+
+    function openLightbox(src) {
+      lightboxImg.src = src;
+      lightboxOverlay.classList.add("active");
     }
-  });
-</script>
 
+    function closeLightbox() {
+      lightboxOverlay.classList.remove("active");
+    }
 
+    function navigateLightbox(direction) {
+      currentIndex = (currentIndex + direction + galleryImages.length) % galleryImages.length;
+      const nextSrc = galleryImages[currentIndex].href;
+      lightboxImg.src = nextSrc;
+    }
 
+    document.addEventListener("keydown", (e) => {
+      if (!lightboxOverlay.classList.contains("active")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") navigateLightbox(-1);
+      if (e.key === "ArrowRight") navigateLightbox(1);
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="js/Swiper.js"></script>
+  <script src="js/script.js"></script>
 </body>
 
 </html>

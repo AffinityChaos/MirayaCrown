@@ -7,60 +7,13 @@
   <title>Miraya Crown | Our Gallery</title>
   <link rel="shortcut icon" href="assets/favicon.png" type="image/x-icon">
   <!-- cdn -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
   <link rel="stylesheet" href="css/preloader.css" />
   <link rel="stylesheet" href="css/styles.css" />
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    .lightbox-overlay {
-      position: fixed;
-      display: none;
-      justify-content: center;
-      align-items: center;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: rgba(0, 0, 0, 0.85);
-      z-index: 9999;
-    }
-
-    .lightbox-overlay.active {
-      display: flex;
-    }
-
-    .lightbox-overlay img {
-      max-width: 90%;
-      max-height: 90%;
-      box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
-    }
-
-    .close-btn, .nav-btn {
-      position: absolute;
-      top: 20px;
-      font-size: 32px;
-      color: white;
-      cursor: pointer;
-      z-index: 10000;
-    }
-
-    .close-btn {
-      right: 30px;
-    }
-
-    .nav-btn.prev {
-      left: 20px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-
-    .nav-btn.next {
-      right: 20px;
-      top: 50%;
-      transform: translateY(-50%);
-    }
-  </style>
+  
 </head>
 
 <body>
@@ -171,304 +124,205 @@
       <h2 class="text-xl lg:text-3xl font-bold italic tracking-wide mt-2 text-primary drop-shadow-lg">Moments Captured, Memories Created.</h2>
       <p class="text-secondary text-sm mt-3 lg:px-40">Our gallery captures the essence of every celebration — from intimate gatherings to grand events. Explore the vibrant energy, elegant décor, and joyful memories that define our space.</p>
     </div>
-    <div class="grid grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-1 mt-10">
+    <div class="grid grid-cols-2 lg:grid-cols-4 xl:grid-cols-4 gap-1 lg:gap-2 mt-10">
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p1.jpg" data-lightbox="miraya">
+        <a href="assets/images/p1.jpg" data-fancybox="gallery" >
           <img src="assets/images/p1.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p2.jpg" data-lightbox="miraya">
+        <a href="assets/images/p2.jpg" data-fancybox="gallery" >
           <img src="assets/images/p2.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p3.jpg" data-lightbox="miraya">
+        <a href="assets/images/p3.jpg" data-fancybox="gallery" >
           <img src="assets/images/p3.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p4.jpg" data-lightbox="miraya">
+        <a href="assets/images/p4.jpg" data-fancybox="gallery" >
           <img src="assets/images/p4.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p5.jpg" data-lightbox="miraya">
+        <a href="assets/images/p5.jpg" data-fancybox="gallery" >
           <img src="assets/images/p5.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p6.jpg" data-lightbox="miraya">
+        <a href="assets/images/p6.jpg" data-fancybox="gallery" >
           <img src="assets/images/p6.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div> 
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/p7.jpg" data-lightbox="miraya">
+        <a href="assets/images/p7.jpg" data-fancybox="gallery" >
           <img src="assets/images/p7.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/8.jpg" data-lightbox="miraya">
+        <a href="assets/images/8.jpg" data-fancybox="gallery" >
           <img src="assets/images/8.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <!-- New Images -->
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G1.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G1.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G1.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G2.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G2.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G2.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G3.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G3.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G3.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G4.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G4.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G4.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div><div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G4.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G4.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G4.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G5.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G5.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G5.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G6.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G6.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G6.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G7.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G7.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G7.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G8.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G8.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G8.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G10.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G10.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G10.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G11.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G11.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G11.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G12.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G12.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G12.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G13.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G13.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G13.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G14.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G14.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G14.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G15.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G15.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G15.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G16.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G16.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G16.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G17.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G17.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G17.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G18.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G18.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G18.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G19.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G19.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G19.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G20.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G20.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G20.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G21.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G21.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G21.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G22.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G22.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G22.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G23.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G23.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G23.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G24.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G24.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G24.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G25.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G25.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G25.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/images/NewImages/G26.jpg" data-lightbox="miraya">
+        <a href="assets/images/NewImages/G26.jpg" data-fancybox="gallery" >
           <img src="assets/images/NewImages/G26.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/out1.jpg" data-lightbox="miraya">
+        <a href="assets/out1.jpg" data-fancybox="gallery" >
           <img src="assets/out1.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       <div class="border border-gray-300 overflow-hidden gallery-img">
-        <a href="assets/out3.jpg" data-lightbox="miraya">
+        <a href="assets/out3.jpg" data-fancybox="gallery" >
           <img src="assets/out3.jpg" alt="" class="w-full h-full object-cover">
         </a>
       </div>
       
     </div>
   </div>
-  <!-- Lightbox HTML -->
-  <div class="lightbox-overlay" id="lightbox">
-    <span class="close-btn" onclick="closeLightbox()">&times;</span>
-    <span class="nav-btn prev" onclick="navigateLightbox(-1)">&#10094;</span>
-    <img id="lightbox-img" src="" alt="Gallery View" />
-    <span class="nav-btn next" onclick="navigateLightbox(1)">&#10095;</span>
-  </div>
+  
   <!-- footer -->
-  <footer class="w-full primary-bg-color pt-10 lg:pt-0">
-    <div class="grid sm:grid-cols-1 lg:grid-cols-4 sm:p-2 lg:p-20 lg:pb-10">
-      <div class="mx-2 my-2 lg:m-0">
-        <div class="h-[80px] lg:h-[80px]">
-          <img src="assets/logo1.png" alt="" class="h-full object-fit">
-        </div>
-        <ul class="social flex gap-x-3  mt-4">
-          <li><a href=""
-              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
-                class="fa-brands fa-facebook text-xl"></i></a></li>
-          <li><a href=""
-              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
-                class="fa-brands fa-instagram text-xl"></i></a></li>
-          <li><a href=""
-              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
-                class="fa-brands fa-twitter text-xl"></i></a></li>
-          <li><a href=""
-              class="text-white hover:text-yellow-700 transition-all duration-800 rounded-full w-[40px] h-[40px] border block flex justify-center items-center"><i
-                class="fa-brands fa-youtube text-xl"></i></a></li>
-        </ul>
-      </div>
-      <div class="mx-2 my-2 lg:m-0">
-        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Quick Links</h5>
-        <ul class="px-2">
-          <li class="pb-1"><a href="index.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Home</a></li>
-          <li class="pb-1"><a href="gallery.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Our Gallery</a></li>
-          <li class="pb-1"><a href="service.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Services</a></li>
-          <li class="pb-1"><a href="about.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">About Us</a></li>
-          <li class="pb-1"><a href="contact.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Contact Us</a></li>
-        </ul>
-      </div>
-      <div class="mx-2 my-2 lg:m-0">
-        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Useful Links</h5>
-        <ul class="px-2">
-          <li class="pb-1"><a href="contact.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Privacy Policy</a></li>
-          <li class="pb-1"><a href="contact.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Terms & Conditions</a></li>
-          <li class="pb-1"><a href="service.html"
-              class="text-white hover:text-yellow-700 transition-all duration-800 text-sm">Book an Appointment</a></li>
-        </ul>
-      </div>
-      <div class="mx-2 my-2 lg:m-0">
-        <h5 class="text-2xl drop-shadow-lg font-semibold active sm:py-2 lg:py-0 lg:pb-2">Connect With US</h5>
-        <div class="px-2">
-          <address class="text-sm text-white pb-1 text-sm"> PKST Town Central, Near Ek Murti Chowk, Greater Noida West
-          </address>
-          <a href="tel:9990593636"
-            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">+91-9990-593-636</a>
-          <a href="mailto:info@mirayacrown.com"
-            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">info@mirayacrown.com</a>
-          <a href="mailto:mirayacrown.tcgn@gmail.com"
-            class="block pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800 text-sm">mirayacrown.tcgn@gmail.com</a>
-        </div>
+  <?php include 'footer.php'; ?>
 
-      </div>
-    </div>
-    <div class="border-t border-yellow-800 sm:mx-4 lg:mx-20">
-      <p class="text-center text-xs text-white py-3">Copyright © 2025. All rights reserved. <a href="rantechnology.in"
-          class="pb-1 text-sm text-white hover:text-yellow-700 transition-all duration-800">Powered by Rantechnology</a>
-      </p>
-    </div>
-  </footer>
-  <!-- Scripts -->
-  <script>
-    const lightboxOverlay = document.getElementById("lightbox");
-    const lightboxImg = document.getElementById("lightbox-img");
-    const galleryImages = document.querySelectorAll(".gallery-img a");
-    let currentIndex = 0;
+  
+  <!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
 
-    galleryImages.forEach((link, index) => {
-      link.addEventListener("click", (e) => {
-        e.preventDefault();
-        currentIndex = index;
-        openLightbox(link.href);
-      });
-    });
+<!-- Fancybox JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
 
-    function openLightbox(src) {
-      lightboxImg.src = src;
-      lightboxOverlay.classList.add("active");
-    }
-
-    function closeLightbox() {
-      lightboxOverlay.classList.remove("active");
-    }
-
-    function navigateLightbox(direction) {
-      currentIndex = (currentIndex + direction + galleryImages.length) % galleryImages.length;
-      const nextSrc = galleryImages[currentIndex].href;
-      lightboxImg.src = nextSrc;
-    }
-
-    document.addEventListener("keydown", (e) => {
-      if (!lightboxOverlay.classList.contains("active")) return;
-      if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowLeft") navigateLightbox(-1);
-      if (e.key === "ArrowRight") navigateLightbox(1);
-    });
-  </script>
-
+<!-- Initialize Fancybox -->
+<script>
+    
+</script>
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="js/Swiper.js"></script>
   <script src="js/script.js"></script>

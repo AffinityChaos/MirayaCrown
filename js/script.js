@@ -2,7 +2,7 @@
 
 if (header) {
   window.addEventListener("scroll", () => {
-    if (window.scrollY > 0) {
+    if (window.scrollY > 10) {
       header.classList.add("absolute-header");
       header.classList.add('primary-bg-color');
     } else {
@@ -60,3 +60,18 @@ rotateElements.forEach((element) => {
     element.classList.toggle("rotate-y-180");
   });
 });
+
+
+
+$('[data-fancybox="gallery"]').fancybox({
+        buttons: [
+            "slideShow",
+            "thumbs",
+            "zoom",
+            "fullScreen",
+            "share",
+            "close"
+        ],
+        loop: false,
+        protect: true
+    });

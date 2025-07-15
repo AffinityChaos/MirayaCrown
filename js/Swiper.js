@@ -5,7 +5,7 @@ const swiper = new Swiper(".hero-swiper", {
   slidesPerView: "auto",
   loop: true,
   autoplay: {
-    delay: 5000,
+    delay: 3000,
     disableOnInteraction: false,
   },
   creativeEffect: {

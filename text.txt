@@ -5,3 +5,10 @@ address:  PKS Town Central, Sec 16B Road, Greater Noida West, Uttar Pradesh - 
 Insta - www.instagram.com/mirayacrown
 Fb - www.facebook.com/MirayaCrown
 YT - www.youtube.com/MirayaCrown
+
+videos link of Cloudinary
+1) https://res.cloudinary.com/di2oizyaa/video/upload/v1752593792/fe9tlze4jjs87uhau3ap.mp4" class="absolute top-0 left-0 w-full h-full object-cover z-0
+
+2)https://res.cloudinary.com/di2oizyaa/video/upload/v1752593795/k5ltzok5akpmy894i8jm.mp4" class="absolute top-0 left-0 w-full h-full object-cover z-0
+
+3)https://res.cloudinary.com/di2oizyaa/video/upload/v1752593793/uhqk5uwgdnrefhs9fu0l.mp4" class="absolute top-0 left-0 w-full h-full object-cover z-0

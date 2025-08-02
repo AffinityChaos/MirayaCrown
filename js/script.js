@@ -1,4 +1,23 @@
- const header = document.getElementById("header");
+document.addEventListener("DOMContentLoaded", () => {
+  const popupContainer = document.getElementById("popupContainer");
+  const closeBtn = document.getElementById("closeBtn");
+  const openBtn = document.getElementById('openBtn')
+  // Show popup after 3 seconds
+  setTimeout(() => {
+    popupContainer.classList.add("active");
+  }, 3000);
+  openBtn.addEventListener('click',()=>{
+    popupContainer.classList.add('active');
+  })
+  // Close popup on button click
+  closeBtn.addEventListener("click", () => {
+    popupContainer.classList.remove("active");
+  });
+});
+
+
+
+const header = document.getElementById("header");
 
 if (header) {
   window.addEventListener("scroll", () => {

@@ -111,11 +111,11 @@
         </ul>
       </nav>
 
-      <a href="Contact.html"
+      <button type="button" id="openBtn"
         class="hidden lg:block px-5 py-2 border border-gray-300 text-white font-semibold hover:bg-white transition-all duration-1200 hover:text-yellow-600"
         data-text="Reservation">
         Reservation
-      </a>
+    </button>
     </div>
   </header>
   <!-- Slider main container -->
@@ -470,7 +470,7 @@
     </div>
     <div class="w-full lg:w-[64%] flex flex-wrap mt-8 lg:mt-0">
       <!-- card 1 -->
-      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-r border-gray-300">
+      <div class="w-full lg:w-[50%]  p-3 border-b lg:border-r border-gray-300">
         <div class="w-full mb-4">
           <img src="assets/parking.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -485,7 +485,7 @@
         </div>
       </div>
       <!-- card 2 -->
-      <div class="w-full lg:w-[50%] xl:h-fit p-3 border-b border-gray-300">
+      <div class="w-full lg:w-[50%] p-3 border-b border-gray-300">
         <div class="w-full mb-4">
           <img src="assets/services.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -500,7 +500,7 @@
         </div>
       </div>
       <!-- card 3 -->
-      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-r border-gray-300">
+      <div class="w-full lg:w-[50%] p-3 border-b lg:border-r border-gray-300">
         <div class="w-full mb-4">
           <img src="assets/rooms.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -514,7 +514,7 @@
         </div>
       </div>
       <!-- card 4 -->
-      <div class="w-full lg:w-[50%] h-fit p-3 border-b border-gray-300">
+      <div class="w-full lg:w-[50%] p-3 border-b border-gray-300">
         <div class="w-full mb-4">
           <img src="assets/exceptional.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -528,7 +528,7 @@
         </div>
       </div>
       <!-- card 5 -->
-      <div class="w-full lg:w-[50%] h-fit p-3 border-b lg:border-b-0 lg:border-r border-gray-300">
+      <div class="w-full lg:w-[50%] p-3 border-b lg:border-b-0 lg:border-r border-gray-300">
         <div class="w-full mb-4">
           <img src="assets/outdoor.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -542,7 +542,7 @@
         </div>
       </div>
       <!-- card 6 -->
-      <div class="w-full lg:w-[50%] h-fit p-3 ">
+      <div class="w-full lg:w-[50%] p-3 ">
         <div class="w-full mb-4">
           <img src="assets/indoor.png" alt="" class="w-[70px] h-[70px] " />
         </div>
@@ -569,11 +569,11 @@
       <p class="lg:text-md xl:text-lg font-semibold text-white my-4 mx-56 hidden lg:inline-block">Host your special day
         in a venue designed to impress — where stunning ambiance, tailored services, and seamless hospitality come
         together to create memories that last a lifetime.</p>
-      <a href="Contact.html"
+      <button type="button" id="openBtn"
         class="px-4 lg:px-8 py-2 lg:py-3 border border-gray-300 hover:text-white bg-white hover:bg-transparent transition-all duration-1200 text-yellow-600 text-xs font-bold"
         data-text="Schedule a Visit">
         Schedule a Visit
-      </a>
+      </button>
     </div>
     <div
       class="hidden lg:w-[200px] h-[200px] rounded-full shadow-lg flex overflow-hidden justify-center items-center shadow-xl shadow-gray-600 p-3 primary-bg-color since">
@@ -1054,6 +1054,46 @@
       </p>
     </div>
   </footer>
+
+  <!-- Pop Up form -->
+  <div class="popup-container" id="popupContainer">
+    <div class="w-full h-screen flex items-center justify-center bg-black/80">
+        <div class="border border-gray-300 rounded-lg lg:w-[40vw] w-full flex flex-col lg:flex-row m-4 bg-white" >
+            <div class="lg:w-[54%] border border-gray-300 overflow-hidden rounded-tl-lg rounded-tr-lg lg:rounded-none lg:rounded-l-lg h-[30vh] lg:h-[60vh] popUpImage-wrapper">
+                <img src="assets/corporate1.jpg" alt="" class="w-full h-full object-cover rounded-tl-lg rounded-tr-lg lg:rounded-none lg:rounded-l-lg">
+            </div>
+            <div class="lg:w-[46%] flex flex-col p-5 justify-center">
+                <h1 class="text-xl font-bold text-blue-800">Contact Us</h1>
+                <p class="text-xs mb-4 mt-2 text-gray-500">If you have any questions, feel free to reach out!</p>
+                <form action="mail.php" method="post">
+                    <div class="mb-3">
+                        <input type="text" placeholder="Enter your name" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="tel" placeholder="Enter your phone number" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Mobile">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" placeholder="Enter your email" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Email">
+                    </div>
+
+                    <div class="mb-3">
+                        <textarea placeholder="Enter your message" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" rows="3" name="Message"></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-500 text-xs font-bold text-white text-center px-2 py-1.5 w-full">Submit</button>
+                </form>
+
+            </div>
+            <div class="relative right-0 top-0 z-10">
+                <button class="absolute top-2 right-2 bg-gray-200 text-gray-500 rounded-full w-6 h-6 hover:bg-gray-300 focus:outline-none" id="closeBtn">
+                    <i class="fa-solid fa-x text-xs"></i>
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+  </div>
+
   <!-- scripts -->
   <!-- jQuery -->
   <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>

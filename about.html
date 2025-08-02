@@ -109,11 +109,11 @@
         </ul>
       </nav>
 
-      <a href="Contact.html"
+      <button type="button" id="openBtn"
         class="hidden lg:block px-5 py-2 border border-gray-300 text-white font-semibold hover:bg-white transition-all duration-1200 hover:text-yellow-600"
         data-text="Reservation">
         Reservation
-      </a>
+    </button>
     </div>
   </header>
   <!-- page title -->
@@ -561,7 +561,44 @@
       </p>
     </div>
   </footer>
+  <!-- Pop Up form -->
+  <div class="popup-container" id="popupContainer">
+    <div class="w-full h-screen flex items-center justify-center bg-black/80">
+        <div class="border border-gray-300 rounded-lg lg:w-[40vw] w-full flex flex-col lg:flex-row m-4 bg-white" >
+            <div class="lg:w-[54%] border border-gray-300 overflow-hidden rounded-tl-lg rounded-tr-lg lg:rounded-none lg:rounded-l-lg h-[30vh] lg:h-[60vh] popUpImage-wrapper">
+                <img src="assets/corporate1.jpg" alt="" class="w-full h-full object-cover rounded-tl-lg rounded-tr-lg lg:rounded-none lg:rounded-l-lg">
+            </div>
+            <div class="lg:w-[46%] flex flex-col p-5 justify-center">
+                <h1 class="text-xl font-bold text-blue-800">Contact Us</h1>
+                <p class="text-xs mb-4 mt-2 text-gray-500">If you have any questions, feel free to reach out!</p>
+                <form action="mail.php" method="post">
+                    <div class="mb-3">
+                        <input type="text" placeholder="Enter your name" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Name">
+                    </div>
+                    <div class="mb-3">
+                        <input type="tel" placeholder="Enter your phone number" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Mobile">
+                    </div>
+                    <div class="mb-3">
+                        <input type="email" placeholder="Enter your email" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" name="Email">
+                    </div>
 
+                    <div class="mb-3">
+                        <textarea placeholder="Enter your message" class="w-full px-2 py-1.5 border border-gray-200 outline-none text-xs text-gray-400 placeholder:text-xs" rows="3" name="Message"></textarea>
+                    </div>
+                    <button type="submit" class="bg-blue-500 text-xs font-bold text-white text-center px-2 py-1.5 w-full">Submit</button>
+                </form>
+
+            </div>
+            <div class="relative right-0 top-0 z-10">
+                <button class="absolute top-2 right-2 bg-gray-200 text-gray-500 rounded-full w-6 h-6 hover:bg-gray-300 focus:outline-none" id="closeBtn">
+                    <i class="fa-solid fa-x text-xs"></i>
+                </button>
+
+            </div>
+        </div>
+
+    </div>
+  </div>
   <!-- scripts -->
   <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
   <script src="js/Swiper.js"></script>
